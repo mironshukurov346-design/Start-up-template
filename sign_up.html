@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing template for startups</title>
+    <link rel="shortcup icon" href="image/logo.png" type="image/x-icon" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="css/registration.css" />
+  </head>
+  <body>
+    <!-- header start -->
+    <header class="header">
+      <div class="header_container">
+        <a href="index.html" class="header_logo">
+          <img src="image/logo.png" alt="" />
+        </a>
+
+        <div class="header_btnBox">
+          <a href="sign_in.html" class="button button-sm">Sign in</a>
+          <a href="sign_up.html" class="button button-sm">Sign up</a>
+        </div>
+      </div>
+    </header>
+    <!-- header end -->
+
+    <!-- sign_in start -->
+    <section class="signUp">
+      <div class="signUp_container">
+        <div class="signUp_textBox">
+          <h1 class="title title-lg">
+            Welcome. We exist to make entrepreneurism easier.
+          </h1>
+        </div>
+
+        <div class="signUp_formBox">
+          <form autocomplete="off">
+            <a href="#">
+              <div class="signUp_formIcon">
+                <i class="fa-brands fa-google"></i>
+              </div>
+
+              Sign up with Google
+            </a>
+
+            <p class="signUp_formTitle">
+              <span>Or, register with your email</span>
+            </p>
+
+            <div class="signUp_formInput">
+              <label for="full_name">Full Name <span>*</span></label>
+              <input
+                type="text"
+                placeholder="First and last name"
+                id="full_name"
+                required
+              />
+            </div>
+
+            <div class="signUp_formInput">
+              <label for="Company_name">Company Name <span>*</span></label>
+              <input
+                type="text"
+                placeholder="Your company or app name"
+                id="Company_name"
+                required
+              />
+            </div>
+
+            <div class="signUp_formInput">
+              <label for="Work_email"> Work Email <span>*</span></label>
+              <input
+                type="email"
+                placeholder="you@yourcompany.com"
+                id="Work_email"
+                required
+              />
+            </div>
+
+            <div class="signUp_formInput">
+              <label for="Password_create">Password Create<span>*</span></label>
+              <input
+                type="password"
+                placeholder="Password (at least 10 characters)"
+                id="Password_create"
+                required
+              />
+            </div>
+
+
+            <div class="signUp_formInput">
+              <label for="Password_confirm">Password Confirm<span>*</span></label>
+              <input
+                type="password"
+                placeholder="Password (at least 10 characters)"
+                id="Password_confirm"
+                required
+              />
+            </div>
+
+
+
+            
+            <button>Sign up</button>
+
+            <h5>
+              Already using Open PRO?
+              <a href="sign_up.html">Sign ip</a>
+            </h5>
+          </form>
+        </div>
+      </div>
+    </section>
+    <!-- sign_in end -->
+    <!-- langar start -->
+    <a href="#" id="anchor">
+      <i class="fa-solid fa-angle-up"></i>
+    </a>
+    <!-- langar end -->
+
+    <script>
+      window.addEventListener("scroll", function () {
+        let header = document.querySelector(".header");
+        let anchor = document.querySelector("#anchor");
+
+        header.classList.toggle("active", window.scrollY > 0);
+
+        anchor.classList.toggle("active", window.scrollY > 500);
+      });
+    </script>
+  </body>
+</html>

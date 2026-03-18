@@ -1,0 +1,126 @@
+:root {
+  --white: #d9e3ea;
+  --gray: #9ba9b4;
+  --primary: #5d5dff;
+  --red: #e53d3e;
+  --black: #25282c;
+}
+
+@font-face {
+  font-family: A400;
+  src: url(../font/ArchitectsDaughter-400.ttf);
+}
+
+@font-face {
+  font-family: I800;
+  src: url(../font/Inter-800.ttf);
+}
+
+@font-face {
+  font-family: I700;
+  src: url(../font/Inter-700.ttf);
+}
+
+@font-face {
+  font-family: I400;
+  src: url(../font/Inter-400.ttf);
+}
+
+@font-face {
+  font-family: I500;
+  src: url(../font/Inter-500.ttf);
+}
+
+@font-face {
+  font-family: I600;
+  src: url(../font/Inter-600.ttf);
+}
+
+.title {
+  font-family: I800;
+  font-weight: 800;
+  font-size: 40px;
+  line-height: 50px;
+  letter-spacing: -0.5px;
+  color: var(--white);
+}
+
+.title-lg {
+  font-size: 52px;
+  line-height: 62px;
+}
+
+.title-sm {
+  font-family: I700;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 42px;
+  letter-spacing: -0.25px;
+}
+
+.title-xm {
+  font-family: I700;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 34px;
+  letter-spacing: -0.25px;
+}
+
+.text {
+  color: var(--gray);
+  font-family: I400;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 27px;
+  letter-spacing: -0.25px;
+}
+
+.text-lg {
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.text-sm {
+  font-size: 14px;
+  line-height: 30px;
+}
+
+.text-white {
+  color: var(--white);
+}
+
+.text-primary {
+  color: var(--primary);
+}
+
+/* subtitle star */
+
+/* subtitle end */
+
+/* button  star */
+.button {
+  display: inline-block;
+  border: none;
+  outline: none;
+  padding: 12px 32px;
+  background-color: var(--primary);
+  border-radius: 2px;
+  font-family: I500;
+  font-weight: 500;
+  color: #fff;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: -0.25px;
+  text-decoration: none;
+  transition-duration: 0.3s;
+}
+
+.button-sm {
+  padding: 8px 20px;
+}
+
+.button:hover {
+  background-color: #fff;
+  color: var(--primary);
+}
+/* button end */

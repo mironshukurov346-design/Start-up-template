@@ -1,0 +1,382 @@
+@import "var.css";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+*::selection {
+  background-color: var(--primary);
+}
+
+body {
+  background-color: #151719;
+}
+
+body::-webkit-scrollbar {
+  width: 16px;
+}
+
+body::-webkit-scrollbar-thumb {
+  background-color: var(--primary);
+  border: 3px solid #151719;
+  border-radius: 10px;
+}
+
+body::-webkit-scrollbar-thumb:hover {
+  background-color: #fff;
+}
+
+/* header start */
+.header {
+  padding: 20px 0;
+  position: fixed;
+  z-index: 100;
+  width: 100%;
+  transition-duration: 0.3s;
+}
+
+.header.active {
+  background-color: #151719;
+}
+
+.header_container {
+  width: 1104px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header_logo {
+  display: flex;
+  animation: logo 2s linear infinite;
+  animation-play-state: paused;
+}
+
+.header_logo:hover {
+  animation-play-state: running;
+}
+
+@keyframes logo {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.header_logo img {
+  height: 32px;
+}
+
+.header_btnBox {
+  display: flex;
+  gap: 31px;
+}
+
+.header_btnBox a:first-child {
+  background-color: transparent;
+  color: var(--primary);
+}
+
+.header_btnBox a:first-child:hover {
+  color: #c5d2dc;
+  background-color: #33363a;
+}
+
+/* langar start */
+#anchor {
+  position: fixed;
+  bottom: -32px;
+  right: 32px;
+  transition-duration: 0.3s;
+}
+
+#anchor.active {
+  bottom: 32px;
+}
+
+#anchor {
+  text-decoration: none;
+  transition-duration: 0.3s;
+  font-size: 16px;
+  color: var(--primary);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 32px;
+  height: 32px;
+  background-color: var(--black);
+  border-radius: 50%;
+}
+
+#anchor:hover {
+  background-color: var(--primary);
+  color: #fff;
+}
+/* langar end */
+/* sign_in  start*/
+.signIn,
+.signUp {
+  position: relative;
+  padding: 160px 0 67px;
+}
+
+.signIn::before,
+.signUp::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 442px;
+  height: 326px;
+  z-index: -1;
+  background-image: url(../image/hero_shape1.png);
+  background-size: cover;
+}
+
+.signIn_container,
+.signUp_container  {
+  width: 1104px;
+  margin: 0 auto;
+}
+
+.signIn_textBox,
+.signUp_textBox{
+  width: 768px;
+  text-align: center;
+  margin: 0 auto 80px;
+}
+
+.signIn_formBox form,
+.signUp_formBox form {
+  width: 400px;
+  margin: 0 auto;
+}
+
+.signIn_formBox form > a,
+.signUp_formBox form > a  {
+  display: inline-block;
+  width: 100%;
+  padding: 12px;
+  text-align: center;
+  margin-bottom: 36px;
+  background-color: var(--red);
+  border-radius: 2px;
+  outline: none;
+  font-family: I500;
+  font-weight: 500;
+  color: #fff;
+  font-size: 16px;
+  line-height: 24px;
+  text-decoration: none;
+  transition-duration: 0.3s;
+  position: relative;
+}
+
+.signIn_formBox form > a:hover,
+.signUp_formBox form > a:hover {
+  background-color: #fff;
+  color: var(--red);
+}
+
+.signIn_formIcon,
+.signUp_formIcon {
+  position: absolute;
+  top: 50%;
+  left: 16px;
+  transform: translateY(-50%);
+  width: 31px;
+  text-align-last: left;
+  font-size: 14px;
+  border-right: 1px solid #f56565;
+}
+
+.sign_formTitle,
+.signUp_formTitle  {
+  font-family: I400;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: -0.25px;
+  margin-bottom: 24px;
+  text-align-last: center;
+  color: var(--gray);
+  position: relative;
+}
+
+.sign_formTitle::before,
+.signUp_formTitle::before  {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  transform: translateY(-50%);
+  border: 1px solid #33363a;
+}
+
+.sign_formTitle span,
+.signUp_formTitle span {
+  background-color: #151719;
+  position: relative;
+  padding: 0 12px;
+}
+
+.signIn_formInput,
+.signUp_formInput {
+  margin-bottom: 16px;
+}
+
+.signIn_formInput label,
+.signUp_formInput label  {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--white);
+  font-family: I500;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0px;
+}
+
+.signIn_formInput label span,
+.signUp_formInput label span  {
+  color: var(--red);
+}
+
+.signIn_formInput input,
+.signUp_formInput input  {
+  display: block;
+  width: 100%;
+  padding: 12px 16px;
+  outline: none;
+  background-color: transparent;
+  border: 1px solid #33363a;
+  border-radius: 2px;
+  font-family: I400;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: -0.25px;
+  color: #fff;
+  transition-duration: 0.3s;
+}
+
+.signIn_formInput input:focus,
+.signUp_formInput input:focus  {
+  border: 1px solid #fff;
+}
+
+.signIn_formInput input::placeholder,
+.signUp_formInput input::placeholder  {
+  color: var(--gray);
+}
+
+.signIn_formCheck,
+.signUp_formCheck  {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.signIn_formCheck label,
+.signUp_formCheck label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.signIn_formCheck label input,
+.signUp_formCheck label input  {
+  cursor: pointer;
+  accent-color: var(--primary);
+}
+
+.signIn_formCheck label span,
+.signUp_formCheck label span  {
+  font-family: I400;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: -0.25px;
+  color: var(--gray);
+  user-select: none !important;
+}
+
+.signIn_formCheck a,
+.signUp_formCheck a  {
+  font-family: I400;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: -0.25px;
+  color: var(--primary);
+  text-decoration: none;
+  transition-duration: 0.3s;
+}
+
+.signIn_formCheck a:hover,
+.signUp_formCheck a:hover  {
+  color: var(--white);
+}
+
+.signIn_formBox form button,
+.signUp_formBox form button  {
+  display: inline-block;
+  width: 100%;
+  border: none;
+  outline: none;
+  background-color: var(--primary);
+  border-radius: 3px;
+  padding: 12px 16px;
+  margin-bottom: 36px;
+  transition-duration: 0.3s;
+  color: #fff;
+  cursor: pointer;
+  font-family: I500;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: -0.25px;
+}
+
+.signIn_formBox form button:hover,
+.signUp_formBox form button:hover  {
+  background-color: #fff;
+  color: var(--primary);
+}
+
+.signIn_formBox form h5,
+.signUp_formBox form h5  {
+  font-family: I400;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: -0.25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  color: var(--gray);
+}
+
+.signIn_formBox form h5 a,
+.signUp_formBox form h5 a  {
+  text-decoration: none;
+  color: var(--primary);
+  transition-duration: 0.3s;
+}
+
+.signIn_formBox form h5 a:hover,
+.signUp_formBox form h5 a:hover {
+  color: #fff;
+}
+/* sign_in end */
